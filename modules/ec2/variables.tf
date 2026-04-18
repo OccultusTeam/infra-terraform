@@ -17,6 +17,14 @@ variable "instance_type_observability" {
 
 }
 
+variable "vpc_id" {
+  type = string
+}
+
+variable "vpc_cidr" {
+  type = string
+}
+
 variable "project_name" {
   description = "Project name used for tagging"
   type        = string

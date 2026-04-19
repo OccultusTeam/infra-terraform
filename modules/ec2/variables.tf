@@ -25,6 +25,10 @@ variable "vpc_cidr" {
   type = string
 }
 
+variable "subnet_id" {
+  type = string
+}
+
 variable "project_name" {
   description = "Project name used for tagging"
   type        = string

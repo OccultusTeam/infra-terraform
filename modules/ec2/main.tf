@@ -3,6 +3,7 @@ resource "aws_instance" "k3s_control_plane" {
   ami                    = data.aws_ami.ubuntu.id
   instance_type          = var.instance_type_control_plane
   key_name               = aws_key_pair.ssh_ec2_key.key_name
+  subnet_id              = var.subnet_id
   vpc_security_group_ids = [aws_security_group.ec2_sg.id]
 
   tags = {
